@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:NotesAPI}",
+            "name": "Debug NotesAPI",
+            "target": "NotesAPI",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug NotesAPI"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:NotesAPI}",
+            "name": "Release NotesAPI",
+            "target": "NotesAPI",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release NotesAPI"
+        }
+    ]
+}
